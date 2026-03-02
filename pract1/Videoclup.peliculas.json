@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "69a58c7a68dbe7fd1988bdc7"
+  },
+  "titulo(tipo String)": "el Padrino",
+  "director(string)": "Francis Ford Coppola",
+  "año(tipo In32)": "1972",
+  "calificación(Double)": "9.2",
+  "Actores(tipoArray)": [
+    "Marlon Brando",
+    "Al pacino",
+    "James Caan"
+  ]
+}]
